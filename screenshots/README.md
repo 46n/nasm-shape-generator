@@ -1,15 +1,15 @@
 # Screenshots
 
-No exported screenshots were found in the current assignment materials.
+This directory contains authentic visual captures of the ICS Shape Drawing Program.
 
-Add actual screenshots here before final portfolio use, for example:
+The image files in this folder are real screenshots from the project outputs and are referenced directly in the main repository README. They are included to support coursework presentation and portfolio documentation without fabricating terminal results.
 
-- terminal menu screen
-- sample circle output
-- sample diamond output
-- sample triangle output
-- sample rectangle output
-- sample square output
+Current screenshots:
 
-Use real captures from the running NASM or Python programs only.
+- `circle-output.png`
+- `diamond-output.png`
+- `triangle-output.png`
+- `rectangle-output.png`
+- `square-output.png`
 
+Only genuine captures from the NASM assembly or Python comparison implementations should be added to this folder in future updates.
