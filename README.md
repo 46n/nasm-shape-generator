@@ -118,7 +118,6 @@ The shape rendering workflow follows a consistent structure: prompt for required
 ```text
 ics-shape-drawing-program
 |-- README.md
-|-- LICENSE                        # not currently included in this repository
 |-- .gitignore
 |-- docs
 |-- screenshots
@@ -126,7 +125,6 @@ ics-shape-drawing-program
 ```
 
 - `README.md` contains the portfolio-style project overview, assignment context, and usage notes.
-- `LICENSE` is referenced in this structural example for standard repository presentation, but no license file is currently included in the project.
 - `.gitignore` excludes Python caches, build outputs, executables, object files, editor files, and temporary artifacts.
 - `docs` contains supporting academic documentation such as the assignment brief summary and the project report PDF.
 - `screenshots` contains genuine exported screenshots from the project outputs used in the portfolio documentation.
