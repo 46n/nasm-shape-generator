@@ -2,6 +2,10 @@
 
 # ICS Shape Drawing Program
 
+![NASM](https://img.shields.io/badge/NASM-x86--64%20Assembly-4B5563)
+![Linux](https://img.shields.io/badge/Linux-System%20Calls-FCC624?logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Includes-Python%20Comparison-3776AB?logo=python&logoColor=white)
+
 **Integrated Computer Systems (ICS) Group Assignment**  
 **Asia Pacific University of Technology and Innovation (APU)**
 
