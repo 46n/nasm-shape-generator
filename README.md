@@ -21,7 +21,7 @@ From a technical perspective, the project helped develop practical skills in Lin
 
 The coursework also included a Python comparison implementation so the same assignment idea could be examined from both low-level and high-level perspectives. This made it possible to compare direct syscall-based assembly programming with a more concise Python approach that uses standard language features such as `input()`, `print()`, and higher-level control structures to achieve similar visible results with less implementation overhead.
 
-My individual contribution to the group project focused on the **Circle** component, including the logic used for circle-related parameter selection and algorithmic terminal rendering within the integrated assembly program.
+The group project combined multiple shape-generation components into one integrated assembly program. The Circle component, together with the other shape modules, demonstrates parameter selection, algorithmic terminal rendering, and coordinated low-level implementation across the team.
 
 ---
 
